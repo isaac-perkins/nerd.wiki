@@ -1,0 +1,66 @@
+# Settings
+
+#### reCAPTCHA
+Create  [reCAPTCHA](https://www.google.com/recaptcha/).
+
+Set configuration in bootstrap/settings.php
+``` php
+  'google' => [
+      'recaptcha' => [
+        'key' => 'Enter Your reCapcha Key',
+        'secret' => 'Enter reCaptch secret'
+      ]
+  ]
+```
+
+#### Google Maps config
+Add your [Google Maps](http://maps.google.com) api key
+
+
+``` php
+  'google' => [
+    'maps' => [
+      'key' => ''
+   ]
+  ]
+```
+
+#### Email
+
+Add details for an SMTP server.
+
+
+``` php
+  'email' => [
+    'sender' => [
+      'email' => 'someone@somewhere.com',
+      'name' => 'Somebody Name'
+    ],
+    'server' => [
+      'host'      => 'pop.mailserver.com',
+      'port'      => '25',
+      'username'  => 'yourserverusername',
+      'password'  => 'yourserverpassword',
+      'protocol'  => 'TLS'   // SSL or TLS
+    ]
+  ]
+```
+
+
+## Internationalization
+Project uses [illuminate/translation](https://github.com/illuminate/translation) for languages.
+
+To add your language copy http/Resources/lang/en_US directory to suit and translate.
+
+Locale is set system wide in [bootstrap/settings](/bootstrap/settings.php)
+``` php
+'locale' => 'en',
+```
+
+Files stored in directories below /Resources/lang. Directories here match the settings value.
+
+Add a translation.
+
+* Copy /Resources/lang/en_US to a new directory. eg: fr_FR.
+* Edit the second array item with translated text for each row. eg: 'save' => 'Sauvegarder'. Translate all files within directory.
+* Set [configuration](/config) to use your translation. eg: 'locale' => 'fr_FR',
