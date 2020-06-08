@@ -8,7 +8,7 @@
 * Git
 * [Composer](https://getcomposer.org/)
 #### Optional
-* Apache (with `mod_rewrite` + `mod_ssl`)
+* [Apache httpd](https://httpd.apache.org/) with `mod_rewrite` + `mod_ssl`
 * [Apache Solr](http://lucene.apache.org/solr/) 
 * [Apache Tika](https://tika.apache.org/)
 
