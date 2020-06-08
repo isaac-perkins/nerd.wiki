@@ -43,17 +43,6 @@ $ cd ../public
 $ gulp build
 ```
 
-#### Allow users to edit configuration
-```bash
-$ chmod 775 bootstrap/settings.php
-```
-
-#### Allow users to edit wiki
-```bash
-$ chmod 775 -R wiki
-```
-
-
 ## Apache Solr
 
 Basic Solr setup, suitable for dev and testing. See [Solr documentation](https://lucene.apache.org/solr/resources.html) for further details.
