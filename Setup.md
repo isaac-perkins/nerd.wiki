@@ -13,7 +13,7 @@
 * [Apache Tika](https://tika.apache.org/)
 
 ## Setup
-Clone or download the repository.
+Clone or download the repository and run setup.
 ```bash
 $ git clone https://github.com/isaac-perkins/nerd.git
 $ composer setup
