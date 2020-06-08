@@ -1,1 +1,0 @@
-[Setup](https://github.com/isaac-perkins/nerd/wiki/Setup)
