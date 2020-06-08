@@ -16,7 +16,6 @@
 Clone or download the repository.
 ```bash
 $ git clone https://github.com/isaac-perkins/nerd.git
-$ composer update
 $ composer setup
 ```
 
