@@ -33,15 +33,9 @@ $ chmod -R 775 http/Resources/views/Emails
 $ composer update
 $ cd console
 $ composer update
-$ cd ../bootstrap
-$ cp parameters.yml.dist parameters.yml
-$ cp settings.php.dist settings.php
-$ nano parameters.yml
-$ nana settings.php
-$ cd ..
-$ console/nerd install
-$ cd ../public
-$ gulp build
+$ cp .env.dist .env
+$ nano .env
+$ nano config/config.xml
 ```
 
 ## Apache Solr
@@ -62,15 +56,15 @@ $ bin/solr start
 - Copy solr conf files:
 
 ```bash
-$ cp -r server/solr/configsets/_default/conf/* server/solr/[Your-Core-Name]/conf
+$ cp -r server/solr/configsets/_default/conf/* server/solr/{your-core-name}/conf
 ```
 
-- Access Solr core admin page: (http://127.0.0.1:8983/solr/#/~cores) and add [Your-Core-Name].
+- Access Solr core admin page: (http://127.0.0.1:8983/solr/#/~cores) and add {your-core-name}.
 
 
 ### Remove documents
 
-http://localhost:8983/solr/#/foresight/documents
+http://localhost:8983/solr/#/{your-core-name}/documents
 
 Change document type to XML, paste the following to delete all...
 ```bash
