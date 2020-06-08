@@ -2,14 +2,15 @@
 
 ## Requirements
 
-* Apache (with `mod_rewrite` + `mod_ssl`)
-* [Apache OpenNLP](https://opennlp.apache.org/)
-* [Apache Solr](http://lucene.apache.org/solr/) {optional}
 * Oracle Java 8
 * PHP `7.4+`: php-curl php-xml php-mbstring php-pgsql php-tidy php-intl
 * PostgreSQL
 * Git
 * [Composer](https://getcomposer.org/)
+#### Optional
+* Apache (with `mod_rewrite` + `mod_ssl`)
+* [Apache Solr](http://lucene.apache.org/solr/) 
+* [Apache Tika](https://tika.apache.org/)
 
 ## Setup
 Clone or download the repository.
