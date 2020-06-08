@@ -2,7 +2,7 @@
 
 ## Requirements
 
-* Oracle Java 8
+* Oracle Java 8+
 * PHP `7.4+`: php-curl php-xml php-mbstring php-pgsql php-tidy php-intl
 * PostgreSQL
 * Git
