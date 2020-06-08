@@ -28,8 +28,8 @@ $ chown -R {you}:www-data ../{dir}
 $ chmod -R 755 ../{dir}
 $ chmod -R 775 cache
 $ chmod -R 775 data
-$ chmod -R +x console/bin/*
-$ chmod -R 775 http/Resources/views/Emails
+$ chmod +x console/bin/*
+$ chmod -R 775 templates/emails
 $ composer update
 $ cd console
 $ composer update
